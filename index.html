@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zaroura Med — Medical Products & Health Consultancy</title>
+  <meta name="description" content="Zaroura Med — Medical products and remote health consultancy. Contact via WhatsApp or Email." />
+  <style>
+    :root{--blue:#0b3b82;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Arial;line-height:1.45;margin:0;color:#0f1724}
+    header{background:linear-gradient(90deg,#f8fbff 0%,#ffffff 100%);padding:28px 18px;border-bottom:1px solid #eef2f7}
+    .container{max-width:980px;margin:0 auto;padding:18px}
+    .top{display:flex;align-items:center;gap:18px}
+    .logo{display:flex;align-items:center;gap:14px}
+    .logo img{height:64px;width:auto}
+    .brand{font-size:28px;font-weight:700;color:var(--blue)}
+    .tag{font-size:12px;color:var(--muted);letter-spacing:1px}
+    .lang-switch{margin-left:auto}
+    .lang-switch button{background:transparent;border:1px solid #e6eefb;padding:8px 10px;margin-left:8px;border-radius:6px;cursor:pointer}
+    main{padding:28px 0}
+    .hero{display:flex;gap:24px;align-items:center}
+    .hero .left{flex:1}
+    .hero h1{font-size:30px;margin:0;color:var(--blue)}
+    .hero p{color:var(--muted);margin:12px 0 18px}
+    .buttons a{display:inline-block;padding:10px 16px;border-radius:8px;margin-right:10px;text-decoration:none;font-weight:600}
+    .btn-ws{background:linear-gradient(90deg,var(--blue),#0a2f66);color:#fff}
+    .btn-mail{border:1px solid var(--blue);color:var(--blue);background:#fff}
+    section{margin-top:28px;padding:18px;border-radius:10px;background:#fff;box-shadow:0 6px 18px rgba(11,59,130,0.04)}
+    h2{margin:0 0 8px;font-size:18px;color:var(--blue)}
+    .muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px}
+    footer{margin-top:24px;padding:18px 0;color:var(--muted);font-size:13px;text-align:center}
+    /* responsive */
+    @media(max-width:720px){.hero{flex-direction:column;align-items:flex-start}.grid{grid-template-columns:1fr}.logo img{height:48px}.brand{font-size:20px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container top">
+      <div class="logo">
+        <!-- put your logo file named "logo.png" in same folder to show here -->
+        <img src="logo.png" alt="Zaroura Med logo" onerror="this.style.display='none'" />
+        <div>
+          <div class="brand">Zaroura Med</div>
+          <div class="tag">MEDICAL PRODUCTS &amp; HEALTH CONSULTANCY</div>
+        </div>
+      </div>
+      <div class="lang-switch">
+        <button data-lang="ar">العربية</button>
+        <button data-lang="en">English</button>
+        <button data-lang="tr">Türkçe</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="left">
+        <h1 data-lang-block="en">Medical products & remote health consultancy — Zaroura Med</h1>
+        <h1 data-lang-block="ar" style="display:none">منتجات طبية واستشارات صحية عن بُعد — Zaroura Med</h1>
+        <h1 data-lang-block="tr" style="display:none">Tıbbi ürünler ve uzaktan sağlık danışmanlığı — Zaroura Med</h1>
+
+        <p data-lang-block="en" class="muted">We supply a wide range of medical products and provide professional health consultations remotely. Contact us for sourcing, bulk orders or medical advice.</p>
+        <p data-lang-block="ar" class="muted" style="display:none">نُوفّر مجموعة واسعة من المنتجات الطبية ونقدّم استشارات صحية مهنية عن بُعد. تواصل معنا لطلبات الشراء أو الاستشارات الطبية.</p>
+        <p data-lang-block="tr" class="muted" style="display:none">Geniş yelpazede tıbbi ürünler sağlıyoruz ve uzaktan profesyonel sağlık danışmanlığı sunuyoruz. Satın alma veya danışmanlık için iletişime geçin.</p>
+
+        <div class="buttons">
+          <a class="btn-ws" id="whatsappBtn" href="#" target="_blank">WhatsApp</a>
+          <a class="btn-mail" id="mailBtn" href="mailto:dr.zaroura.bus@gmail.com">Email</a>
+        </div>
+
+      </div>
+      <div class="right" style="min-width:220px">
+        <section>
+          <h2 data-lang-block="en">Contact</h2>
+          <h2 data-lang-block="ar" style="display:none">تواصل</h2>
+          <h2 data-lang-block="tr" style="display:none">İletişim</h2>
+
+          <div style="margin-top:10px">
+            <div class="muted" data-lang-block="en">WhatsApp:</div>
+            <div data-lang-block="en"><strong>+972 52 435 1924</strong></div>
+
+            <div class="muted" data-lang-block="ar" style="display:none">واتساب:</div>
+            <div data-lang-block="ar" style="display:none"><strong>+972 52 435 1924</strong></div>
+
+            <div class="muted" data-lang-block="tr" style="display:none">WhatsApp:</div>
+            <div data-lang-block="tr" style="display:none"><strong>+972 52 435 1924</strong></div>
+
+            <div class="muted" style="margin-top:8px">Email:</div>
+            <div><a href="mailto:dr.zaroura.bus@gmail.com">dr.zaroura.bus@gmail.com</a></div>
+
+            <div class="muted" style="margin-top:8px">Office (registered):</div>
+            <div>Cengiz sk. Yenimahalle, Ankara — Turkey</div>
+
+            <div class="muted" style="margin-top:8px">Current status:</div>
+            <div>Available remotely (located in Israel) — coordinating with staff in Ankara.</div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section>
+      <h2 data-lang-block="en">About Zaroura Med</h2>
+      <h2 data-lang-block="ar" style="display:none">من نحن</h2>
+      <h2 data-lang-block="tr" style="display:none">Hakkımızda</h2>
+
+      <div class="grid">
+        <div>
+          <p data-lang-block="en" class="muted">Zaroura Med specializes in supplying medical equipment, consumables and remote health consultancy. We work with clinics, hospitals and private customers to source reliable medical products and provide professional guidance.</p>
+          <p data-lang-block="ar" class="muted" style="display:none">تتخصص Zaroura Med في توفير الأجهزة الطبية والمواد الاستهلاكية والاستشارات الصحية عن بُعد. نعمل مع العيادات والمستشفيات والعملاء الخاصين لتوفير منتجات طبية موثوقة وتقديم إرشاد مهني.</p>
+          <p data-lang-block="tr" class="muted" style="display:none">Zaroura Med, tıbbi ekipman, sarf malzemeler ve uzaktan sağlık danışmanlığı sağlamaktadır. Klinikler, hastaneler ve bireysel müşterilerle çalışıyoruz.</p>
+        </div>
+        <div>
+          <p data-lang-block="en" class="muted"><strong>Services:</strong> Product sourcing, bulk supply, remote consultation, product recommendations, logistics coordination.</p>
+          <p data-lang-block="ar" class="muted" style="display:none"><strong>الخدمات:</strong> تأمين المنتجات، التوريد بالجملة، الاستشارات عن بُعد، توصيات المنتجات، وتنسيق اللوجستيات.</p>
+          <p data-lang-block="tr" class="muted" style="display:none"><strong>Hizmetler:</strong> Ürün temini, toptan tedarik, uzaktan danışmanlık, ürün önerileri, lojistik koordinasyon.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section>
+      <h2 data-lang-block="en">Products</h2>
+      <h2 data-lang-block="ar" style="display:none">المنتجات</h2>
+      <h2 data-lang-block="tr" style="display:none">Ürünler</h2>
+
+      <p class="muted" data-lang-block="en">We supply a wide variety of medical products — devices, consumables and equipment. Please contact us with your requirements for quotes and availability.</p>
+      <p class="muted" data-lang-block="ar" style="display:none">نُوفر مجموعة واسعة من المنتجات الطبية — الأجهزة والمواد الاستهلاكية والمعدات. الرجاء التواصل معنا لمعرفة الأسعار والتوافر.</p>
+      <p class="muted" data-lang-block="tr" style="display:none">Cihazlar, sarf malzemeleri ve ekipmanlar dahil geniş bir yelpazede ürün sağlıyoruz. Teklif ve stok için lütfen iletişime geçin.</p>
+    </section>
+
+    <!-- CONTACT FORM (optional) -->
+    <section>
+      <h2 data-lang-block="en">Get in touch</h2>
+      <h2 data-lang-block="ar" style="display:none">تواصل معنا</h2>
+      <h2 data-lang-block="tr" style="display:none">Bize Ulaşın</h2>
+
+      <div style="margin-top:10px">
+        <p class="muted" data-lang-block="en">Click the WhatsApp button to open chat or send an email using the button above. For Payoneer verification, you may share this page link and the contact details shown here.</p>
+        <p class="muted" data-lang-block="ar" style="display:none">اضغط زر الواتساب لفتح المحادثة أو أرسل بريدًا إلكترونيًا. للتحقق في Payoneer، يمكنك مشاركة رابط هذه الصفحة ومعلومات الاتصال الظاهرة هنا.</p>
+        <p class="muted" data-lang-block="tr" style="display:none">Sohbet başlatmak için WhatsApp butonuna tıklayın veya yukarıdaki e-posta butonunu kullanın. Payoneer doğrulaması için bu sayfanın bağlantısını paylaşabilirsiniz.</p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; <span id="year"></span> Zaroura Med — All rights reserved.
+    </footer>
+
+  </main>
+
+  <script>
+    // set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // language switcher
+    function setLang(lang){
+      document.querySelectorAll('[data-lang-block]').forEach(el=>{
+        el.style.display = (el.getAttribute('data-lang-block')===lang)?'block':'none';
+      });
+    }
+    document.querySelectorAll('.lang-switch button').forEach(btn=>{
+      btn.addEventListener('click',()=>setLang(btn.getAttribute('data-lang')));
+    });
+    // default english
+    setLang('en');
+
+    // whatsapp link
+    const phone = '+972524351924'; // international format
+    const waLink = 'https://wa.me/'+phone.replace(/\D/g,'');
+    document.getElementById('whatsappBtn').href = waLink;
+    // mail button already set
+
+  </script>
+</body>
+</html>
